@@ -5,7 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip duck-crates-263.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -14,8 +13,7 @@ jobs:
         with:
           gradle-version: 9.6.0
       - run: gradle build
-        working-directory: duck-crates-263
       - uses: actions/upload-artifact@v4
         with:
           name: duckcrates-jar
-          path: duck-crates-263/build/libs/*.jar
+          path: build/libs/*.jar
