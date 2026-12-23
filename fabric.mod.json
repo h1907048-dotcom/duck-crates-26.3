@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "duckcrates",
+  "version": "${version}",
+  "name": "Duck Crates",
+  "description": "Crates and keys with an opening animation. Any item can be a prize. Keys are earned from playtime. Server-side only.",
+  "authors": ["Duck"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.duck.crates.DuckCrates"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
